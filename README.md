@@ -118,7 +118,9 @@ console.log("The adventure begins!");
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Raman-THARU&theme=github-compact&hide_border=true&area=true" alt="Raman's GitHub contribution graph" />
+<img width="100%" src="https://gitshine.com/graph?username=Raman-THARU&theme=github-compact&hide_border=true&area=true" alt="Raman's GitHub contribution graph" />
+
+</div>
 
 </div>
 
