@@ -118,7 +118,7 @@ console.log("The adventure begins!");
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Raman-THARU&bg_color=0d1117&color=ffffff&line=e63946&point=ffcc00&area=true&hide_border=true&custom_title=RAMAN'S%20GRAND%20LINE%20CODING%20VOYAGE" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Raman-THARU&theme=github-compact&hide_border=true&area=true" alt="Raman's GitHub contribution graph" />
 
 </div>
 
