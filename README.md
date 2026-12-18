@@ -168,10 +168,6 @@ console.log("The adventure begins!");
   <img src="https://img.shields.io/badge/Email_1-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
-<a href="mailto:ramantharu60@gmail.com">
-  <img src="https://img.shields.io/badge/Email_2-Contact-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" />
-</a>
-
 </div>
 
 ---
