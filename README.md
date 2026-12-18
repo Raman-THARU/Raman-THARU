@@ -46,7 +46,7 @@ I love combining creativity, design, and technology to build meaningful digital 
 
 ```javascript
 const raman = {
-    name: "REMY",
+    name: "Raman Tharu",
     username: "REMY",
     location: "Nepal 🇳🇵",
 
