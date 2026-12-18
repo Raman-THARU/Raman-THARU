@@ -1,6 +1,6 @@
 
 <!-- ================================================== -->
-<!--       RAMAN-THARU | ONE PIECE DEVELOPER PROFILE    -->
+<!--       REMY | ONE PIECE DEVELOPER PROFILE    -->
 <!-- ================================================== -->
 
 <div align="center">
@@ -33,7 +33,7 @@
 
 </div>
 
-Hey! I'm **Raman Chaudhary Tharu**, an aspiring developer with a background in **Interior Design** and a growing passion for **Web Development**.
+Hey! I'm **Raman Tharu**, an aspiring developer with a background in **Interior Design** and a growing passion for **Web Development**.
 
 I love combining creativity, design, and technology to build meaningful digital experiences.
 
@@ -46,8 +46,8 @@ I love combining creativity, design, and technology to build meaningful digital 
 
 ```javascript
 const raman = {
-    name: "Raman Chaudhary Tharu",
-    username: "Raman-THARU",
+    name: "Raman Tharu",
+    username: "REMY",
     location: "Nepal 🇳🇵",
 
     background: "Interior Design",
