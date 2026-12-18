@@ -102,7 +102,7 @@ console.log("The adventure begins!");
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Raman-THARU&show_icons=true&theme=dark&bg_color=0d1117&title_color=e63946&icon_color=ffcc00&text_color=ffffff&hide_border=true&rank_icon=github" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Raman-THARU&custom_title=Raman%20Tharu%27s%20GitHub%20Stats&show_icons=true&theme=dark&bg_color=0d1117&title_color=e63946&icon_color=ffcc00&text_color=ffffff&hide_border=true&rank_icon=github" />
 
 <img width="49%" src="https://streak-stats.demolab.com?user=Raman-THARU&theme=dark&background=0d1117&ring=e63946&fire=ffcc00&currStreakLabel=e63946&hide_border=true" />
 
