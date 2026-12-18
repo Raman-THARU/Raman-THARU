@@ -118,7 +118,11 @@ console.log("The adventure begins!");
 
 <div align="center">
 
-<img width="100%" src="https://gitshine.com/graph?username=Raman-THARU&theme=github-compact&hide_border=true&area=true" alt="Raman's GitHub contribution graph" />
+<img
+  width="100%"
+  src="https://gitshine.com/graph?username=Raman-THARU&theme=github-compact&hide_border=true&area=true&custom_title=Raman%20Tharu%27s%20Contribution%20Graph"
+  alt="Raman Tharu's Contribution Graph"
+/>
 
 </div>
 
